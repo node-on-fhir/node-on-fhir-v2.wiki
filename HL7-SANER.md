@@ -1,0 +1,1 @@
+Situational Awareness to Novel Epidemic Response (SANER) is the HL7 initiative (led by Audacious Inquiry) that is geared to pandemic response and coordinating hospital census and bed/ventilator capacity planning.  
