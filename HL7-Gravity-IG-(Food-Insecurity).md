@@ -1,0 +1,1 @@
+Symptomatic, LLC is working with the American Medical Association and the Integrated Health Model Initiative to implement the HL7 Gravity IG on Food Insecurity.  This page will track implementation status for the upcoming May Connectathon.
