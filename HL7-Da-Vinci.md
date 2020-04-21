@@ -1,0 +1,1 @@
+Da Vinci is the HL7 project related to all things financial, including claims, reimbursement, prior authorizations, and the like.  This page will track Node on FHIRs implementation towards the Da Vinci workflows for MACRA reimbursements.  
